@@ -80,3 +80,6 @@
 .subscription-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
 .subscription-actions a,.subscription-actions button{display:inline-block;background:#101a35;color:white;border:0;border-radius:4px;padding:10px 14px;font:inherit;font-size:13px;text-decoration:none;cursor:pointer;}
 .calendar-subscription small{display:block;line-height:1.5;}
+
+/* Ocultar la URL salvo si falla la copia automática. */
+#subscription-url[hidden] { display: none; }
